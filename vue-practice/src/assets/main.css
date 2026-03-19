@@ -1,0 +1,39 @@
+/* 공통 변수와 기본 스타일을 먼저 불러온 뒤 앱 전용 레이아웃을 덧씁니다. */
+@import './base.css';
+
+/* #app은 Vue가 마운트된 뒤 전체 화면을 감싸는 최상위 컨테이너입니다. */
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+/* 링크와 `.green` 클래스가 같은 강조 색상을 공유합니다. */
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  /* 데스크톱 이상에서는 화면 중앙 정렬과 2단 레이아웃을 사용합니다. */
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 2rem;
+  }
+}
