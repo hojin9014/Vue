@@ -16,6 +16,7 @@ import HelloWorld from './components/HelloWorld.vue'
         <!-- `to`에는 이동할 경로를 지정합니다. -->
         <RouterLink to="/">Home</RouterLink>
         <RouterLink to="/about">About</RouterLink>
+        <RouterLink to="/practice">Vue Practice</RouterLink>
         <RouterLink to="/mypage">mypage</RouterLink>
       </nav>
     </div>

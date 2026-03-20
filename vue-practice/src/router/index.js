@@ -27,6 +27,24 @@ const router = createRouter({
       // 마이페이지는 접근할 때만 불러오도록 지연 로딩합니다.
       component: () => import('../views/mypage.vue'),
     },
+    {
+      path: '/practice',
+      name: 'practice',
+      // 실습 페이지는 접근 시점에 불러와 초기 로딩을 가볍게 유지합니다.
+      component: () => import('../views/VuePracticeView.vue'),
+    },
+    {
+      path: '/practice/props-emit',
+      name: 'props-emit-lab',
+      // 컴포넌트 간 데이터 흐름을 집중적으로 연습하는 페이지입니다.
+      component: () => import('../views/PropsEmitLabView.vue'),
+    },
+    {
+      path: '/practice/local-storage',
+      name: 'local-storage-lab',
+      // watch와 localStorage를 이용한 상태 유지 실습 페이지입니다.
+      component: () => import('../views/LocalStorageLabView.vue'),
+    },
   ],
 })
 

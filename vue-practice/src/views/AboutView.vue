@@ -1,5 +1,3 @@
-
-
 <script setup>
 const students = [
   { id: 1, name: 'Kim', score: 95 },
@@ -53,7 +51,6 @@ th {
   background-color: #f5f5f5;
 }
 </style>
-
 
 <style>
 /* scoped가 없으므로 이 스타일은 전역 범위에서 적용됩니다. */
